@@ -2,7 +2,7 @@
 
 Synthesized by sovLoop (Model: qwen3.5:9b)
 Target: `target` (regression | WEIGHTED_GINI)
-Active Model Operations: lgbm_optuna_tuned, catboost_tuned, multiseed_gbdt_bag, ridge_l2_linear
+Active Model Operations: lgbm_optuna_tuned, catboost_tuned, xgb_optuna_tuned, multiseed_gbdt_bag, ridge_l2_linear
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ import pandas as pd
 
 optuna.logging.set_verbosity(optuna.logging.WARNING)
 
-ACTIVE_MODEL_OPS: tuple[str, ...] = ('lgbm_optuna_tuned', 'catboost_tuned', 'multiseed_gbdt_bag', 'ridge_l2_linear')
+ACTIVE_MODEL_OPS: tuple[str, ...] = ('lgbm_optuna_tuned', 'catboost_tuned', 'xgb_optuna_tuned', 'multiseed_gbdt_bag', 'ridge_l2_linear')
 IS_BINARY_TASK: bool = "regression" == "binary_classification"
 
 
