@@ -1,14 +1,14 @@
 """Stage 3 · Target Formulation & Loss Weighting (`pipeline/objective.py`).
 
 Synthesized by sovLoop (Model: qwen3.5:9b)
-Active Operations: standard_task_loss
+Active Operations: rmsle_log1p_objective
 """
 
 from __future__ import annotations
 
 import numpy as np
 
-ACTIVE_OBJECTIVE_OPS: tuple[str, ...] = ('standard_task_loss',)
+ACTIVE_OBJECTIVE_OPS: tuple[str, ...] = ('rmsle_log1p_objective',)
 
 
 def _kaplan_meier_risk_target(times: np.ndarray, events: np.ndarray) -> np.ndarray:
